@@ -1,0 +1,15 @@
+# Multi-agent orchestration
+crewai
+# LLM + retrieval stack
+langchain-classic
+langchain-community
+langchain-huggingface
+langchain-openai
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+# PDF parsing
+pymupdf
+# Utilities
+python-dotenv
+jupyter
